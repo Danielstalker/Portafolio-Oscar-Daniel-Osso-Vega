@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Oscar Daniel Osso Vega</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container-header">
+    <header>
+        <div class="logo">
+            <a href="#inicio">@Oscar Daniel</a>
+        </div>
+        <nav id="nav">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobremi">Sobre mí</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#portfolio">Portafolio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+</div>
+
+<section id="inicio" class="inicio">
+    <div class="container-banner">
+        <img src="./Img/Banner.png" alt="Foto de Oscar Daniel">
+        <h1>Oscar Daniel Osso Vega</h1>
+        <h2>Ingeniero de Software · Programador Junior</h2>
+        <div class="redes">
+            <a href="https://web.facebook.com/oscardaniel.ossovega" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/danielosso.fd/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/Danielstalker" target="_blank"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </div>
+</section>
+
+<section id="sobremi" class="sobremi">
+    <div class="container-section">
+        <h2>Sobre mí</h2>
+        <p>
+            <span>Cordial saludo, mi nombre es Oscar Daniel Osso Vega.</span>
+            Soy una persona responsable, puntual y organizada, con excelente actitud laboral, capacidad de aprendizaje rápido y habilidades para el trabajo en equipo.
+        </p>
+        <div class="fila">
+            <div class="col">
+                <h3>Datos Personales</h3>
+                <ul>
+                    <li><strong>Cumpleaños:</strong> 28/09/2005</li>
+                    <li><strong>Teléfono:</strong> +57 310 564 9174</li>
+                    <li><strong>Email:</strong> ovega2624@gmail.com</li>
+                    <li><strong>Ubicación:</strong> Garzón, Huila, Colombia</li>
+                    <li><strong>Rol:</strong> <span>Backend Junior</span></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h3>Intereses</h3>
+                <div class="container-intereses">
+                    <div class="interes"><i class="fa-solid fa-gamepad"></i><span>Juegos</span></div>
+                    <div class="interes"><i class="fa-solid fa-headphones"></i><span>Música</span></div>
+                    <div class="interes"><i class="fa-solid fa-film"></i><span>Películas</span></div>
+                    <div class="interes"><i class="fa-solid fa-laptop"></i><span>Tecnología</span></div>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="Document/HOJA-DE-VIDA.pdf" download>
+                <button>Descargar CV <i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="skills">
+    <div class="container-section">
+        <h2>Habilidades</h2>
+        <div class="fila">
+            <div class="col">
+                <h3>Técnicas</h3>
+                <div class="skill">
+                    <span>JavaScript</span>
+                    <div class="barra-skill">
+                        <div class="progreso" data-skill="javascript"><span>35%</span></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>HTML & CSS</span>
+                    <div class="barra-skill">
+                        <div class="progreso" data-skill="htmlcss"><span>50%</span></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>Python</span>
+                    <div class="barra-skill">
+                        <div class="progreso" data-skill="python"><span>50%</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <h3>Profesionales</h3>
+                <div class="skill">
+                    <span>Dedicación</span>
+                    <div class="barra-skill">
+                        <div class="progreso" data-skill="dedicacion"><span>80%</span></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>Trabajo en Equipo</span>
+                    <div class="barra-skill">
+                        <div class="progreso" data-skill="equipo"><span>70%</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio" class="portfolio">
+    <div class="container-section">
+        <h2>Portafolio</h2>
+        <div class="galeria">
+            <a href="https://github.com/Danielstalker/Biblioteca-Sena-Laravel" target="_blank" class="proyecto">
+                <img src="Img/Biblioteca Sena.png" alt="Proyecto 1">
+                <div class="overplay">
+                    <h3>Biblioteca Sena</h3>
+                    <p>Laravel · PHP · CSS</p>
+                </div>
+            </a>
+            <a href="https://github.com/Danielstalker/recargos-dominicales.git" target="_blank" class="proyecto">
+                <img src="Img/recargos-dominicales.png" alt="Proyecto 2">
+                <div class="overplay">
+                    <h3>Recargos Dominicales</h3>
+                    <p>Python · HTML</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="contacto" class="contacto">
+    <div class="container-section">
+        <h2>Contacto</h2>
+        <div class="fila">
+            <div class="col">
+                <form action="https://formspree.io/f/xwvpgpop" method="POST">
+                    <input type="text" name="nombre" placeholder="Nombre" required>
+                    <input type="email" name="email" placeholder="Correo electrónico" required>
+                    <textarea name="mensaje" placeholder="Mensaje" rows="5" required></textarea>
+                    
+                    <button type="submit">Enviar <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+            <div class="col">
+                <img src="./Img/mapa.png" alt="Ubicación">
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <a href="#inicio" class="arriba"><i class="fa-solid fa-angle-up"></i></a>
+    <div class="redes">
+        <a href="https://web.facebook.com/oscardaniel.ossovega" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/dank_osso/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://github.com/Danielstalker" target="_blank"><i class="fa-brands fa-github"></i></a>
+    </div>
+    <p>© 2026 Oscar Daniel Osso Vega</p>
+</footer>
+
+<script src="js/Portafolio.js"></script>
+</body>
+</html>
